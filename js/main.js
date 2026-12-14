@@ -25,7 +25,7 @@
     proj_cs_desc: '2D puzzle platformer where colour decides what exists: switch colour and parts of the level appear or vanish. Made as a team, Atomic Lemon Studio, for GitHub Game Off 2026.',
     proj_vt_desc: 'Valheim achievement checklist that shows which foods, fish, trophies and builds I still need. Progress is saved in the browser and can be exported to a file.',
     metric_backend: '92 backend tests', metric_frontend: '297 frontend tests',
-    metric_coverage: '90% coverage', status_wip: 'WIP · In progress', tag_teamwork: 'Teamwork',
+    metric_coverage: '90% coverage', tag_teamwork: 'Teamwork',
     about_p1: 'I’m a full-stack developer, trained through the Web Application Development (DAW) programme. Right now I’m developing projects, and Stay Sidekick is already in production.',
     about_p2: 'Before that I spent two years and five months as a receptionist for a vacation-rental management company. That’s where the idea for Stay Sidekick was born, though the project would come later.',
     about_p3: 'And before the receptionist job, I was a higher technician in clinical and biomedical laboratory, with an internship in the blood bank at Hospital Puerta del Mar: sample analysis, strict protocols and traceability, like any lab technician in healthcare.',
