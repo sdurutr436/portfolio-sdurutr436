@@ -19,4 +19,10 @@
     display: block;
     text-align: center;
   }
+
+  // Sub-block inside a section (e.g. the "just for fun" projects)
+  &--sub {
+    margin-block: $vertical-step $gutter;
+    font-size: $fs-headline-md;
+  }
 }

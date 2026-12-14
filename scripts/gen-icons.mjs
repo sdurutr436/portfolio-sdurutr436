@@ -4,7 +4,8 @@ import { readFileSync, writeFileSync } from 'node:fs';
 const slugs = ['angular','flask','postgresql','docker','railway','springboot','openjdk',
   'mariadb','vite','html5','sass','javascript','typescript','python','reactivex','mysql',
   'mongodb','nginx','digitalocean','githubactions','pytest','vitest','ruff','trivy',
-  'swagger','jsonwebtokens','deezer','eleventy','astro'];
+  'swagger','jsonwebtokens','deezer','eleventy','astro',
+  'nextdotjs','react','tailwindcss','godotengine'];
 const syms = slugs.map(s => {
   const svg = readFileSync(`node_modules/simple-icons/icons/${s}.svg`, 'utf8');
   const d = svg.match(/ d="([^"]+)"/)[1];

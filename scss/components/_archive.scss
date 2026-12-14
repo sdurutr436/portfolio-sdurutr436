@@ -1,0 +1,32 @@
+// ============================================================
+// COMPONENTS / ARCHIVE — full project list, one <details> per year.
+// Reuses the card window (c-card) and the entry list (c-cv).
+// ============================================================
+@use '../abstracts' as *;
+
+.c-archive {
+  display: block; // <details> doesn't lay out reliably as flex
+
+  &__bar {
+    justify-content: space-between;
+    cursor: pointer;
+    list-style: none;
+    border-bottom: 0;
+
+    &::-webkit-details-marker { display: none; }
+    &::after {
+      content: "+";
+      font-family: $font-mono;
+      font-weight: $fw-bold;
+    }
+  }
+
+  &[open] > &__bar {
+    border-bottom: $border;
+    &::after { content: "−"; }
+  }
+
+  &__list { padding: $unit * 4 $unit * 6; }
+
+  a { text-decoration: underline; }
+}
