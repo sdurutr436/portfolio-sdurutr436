@@ -10,7 +10,7 @@
   var EN = {
     skip: 'Skip to content',
     lang_group: 'Language selector',
-    nav_career: 'Career', nav_projects: 'Projects', nav_about: 'About', nav_skills: 'Experience',
+    nav_career: 'Career', nav_projects: 'Projects', nav_all: 'Archive', nav_about: 'About', nav_skills: 'Experience',
     nav_contact: 'Contact', nav_cta: 'Get in touch', nav_toggle: 'Menu',
     theme_toggle: 'Toggle light/dark theme',
     hero_role: 'Full-stack web developer & lab technician',
